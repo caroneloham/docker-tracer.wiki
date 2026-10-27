@@ -23,3 +23,5 @@ La carte d’un fichier décrit sa configuration ; elle ne prouve pas à elle se
 [AutoDocker](https://github.com/caroneloham/autodocker) aide à créer le Compose initial. Vous pouvez ensuite l’importer dans Docker Tracer pour l’explorer et le faire évoluer.
 
 Docker Tracer est en bêta et encore en cours de finalisation. Le [périmètre de vérification](https://github.com/caroneloham/docker-tracer/blob/main/VERIFICATION.md) détaille les limites des contrôles réalisés.
+
+En cas de problème, consultez le [guide de dépannage](https://github.com/caroneloham/docker-tracer/wiki/Depannage).

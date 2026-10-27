@@ -8,6 +8,8 @@
 
 ## Guides
 
+**Un problème ? [Consultez le guide de dépannage](https://github.com/caroneloham/docker-tracer/wiki/Depannage).**
+
 | Pour commencer | Pour aller plus loin |
 | :--- | :--- |
 | [Installer sur Windows ou Linux](https://github.com/caroneloham/docker-tracer/wiki/Installation) | [Développer et lancer les tests](https://github.com/caroneloham/docker-tracer/wiki/Developpement) |

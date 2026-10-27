@@ -24,3 +24,5 @@ Node.js est inclus. Linux x64 avec glibc 2.28 ou plus récent est requis. Les op
 Utilisez le navigateur ouvert par le lanceur ou l’adresse complète qu’il affiche. Le serveur écoute sur `127.0.0.1:4310` et l’adresse initiale active une session locale protégée. Gardez cette adresse privée.
 
 Les données et journaux sont conservés dans `data/`, à côté de l’application. Pour tous les prérequis, voir les instructions [Windows](https://github.com/caroneloham/docker-tracer/blob/main/packaging/README.md) et [Linux](https://github.com/caroneloham/docker-tracer/blob/main/packaging/README-Linux.md).
+
+En cas de problème, consultez le [guide de dépannage](https://github.com/caroneloham/docker-tracer/wiki/Depannage).
